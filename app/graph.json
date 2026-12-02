@@ -1,0 +1,1248 @@
+{
+  "meta": {
+    "id": "MG-PILOT-2026-12-02",
+    "generated_from": "data/canonical",
+    "release_status": "RESEARCH_ALPHA_NOT_EDITORIALLY_CLEARED",
+    "node_count": 56,
+    "edge_count": 19,
+    "research_note": "Supported pilot claims have source pointers; several are pending full HARP RefA review."
+  },
+  "nodes": [
+    {
+      "id": "ENT-000001",
+      "label": "Black Rio baile circuit",
+      "type": "SCENE",
+      "corridor": "black-atlantic",
+      "region": "South America",
+      "place": "Rio de Janeiro",
+      "start_year": null,
+      "date_basis": "Contextual entity; historical dating requires event-level sources",
+      "summary": "1970s Black Rio dance-party networks and sound systems preceding funk carioca",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "ENT-000002",
+      "label": "Brick City club scene",
+      "type": "SCENE",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "Newark",
+      "start_year": null,
+      "date_basis": "Contextual entity; historical dating requires event-level sources",
+      "summary": "Newark DJ and local club network supporting Jersey Club",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "ENT-000003",
+      "label": "JUPSON Studio",
+      "type": "VENUE",
+      "corridor": "black-atlantic",
+      "region": "Africa",
+      "place": "Luanda",
+      "start_year": null,
+      "date_basis": "Contextual entity; historical dating requires event-level sources",
+      "summary": "Kuduro recording studio analysed as social space of collective production",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "ENT-000004",
+      "label": "DJ Tameil",
+      "type": "PERSON",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "Newark",
+      "start_year": null,
+      "date_basis": "Contextual entity; historical dating requires event-level sources",
+      "summary": "Producer and DJ cited in early Jersey Club scene histories",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "ENT-000005",
+      "label": "Roland TR-808",
+      "type": "TECHNOLOGY",
+      "corridor": "black-atlantic",
+      "region": "Global",
+      "place": "Multiple regions",
+      "start_year": null,
+      "date_basis": "Contextual entity; historical dating requires event-level sources",
+      "summary": "Drum machine connected to multiple electronic dance lineages; specific causal edges require investigation",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "ENT-000006",
+      "label": "East Java koplo scene",
+      "type": "SCENE",
+      "corridor": "indonesia",
+      "region": "Southeast Asia",
+      "place": "East Java",
+      "start_year": null,
+      "date_basis": "Contextual entity; historical dating requires event-level sources",
+      "summary": "Regional performance and production environment of dangdut koplo",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "ENT-000007",
+      "label": "Luanda kuduro studios",
+      "type": "SCENE",
+      "corridor": "black-atlantic",
+      "region": "Africa",
+      "place": "Luanda",
+      "start_year": null,
+      "date_basis": "Contextual entity; historical dating requires event-level sources",
+      "summary": "Collective recording and creative networks sustaining kuduro",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000001",
+      "label": "Electro",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "New York",
+      "start_year": 1982,
+      "date_basis": "Broad early-1980s anchor; source-specific date not audited",
+      "summary": "Electronic hip-hop-rooted dance production",
+      "aliases": [
+        "Electro-Funk"
+      ],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000002",
+      "label": "Miami Bass",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "Miami",
+      "start_year": 1985,
+      "date_basis": "Approximate mid-1980s development",
+      "summary": "Bass-heavy electronic dance and hip-hop culture",
+      "aliases": [
+        "Bass Music"
+      ],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000003",
+      "label": "House",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "Chicago",
+      "start_year": 1984,
+      "date_basis": "Approximate mid-1980s development",
+      "summary": "Club-oriented electronic dance lineage",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000004",
+      "label": "Baltimore Club",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "Baltimore",
+      "start_year": 1990,
+      "date_basis": "Late 1980s to early 1990s emergence interval",
+      "summary": "Fast sample-driven club music with local dance culture",
+      "aliases": [
+        "Bmore Club"
+      ],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000005",
+      "label": "Jersey Club",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "Newark",
+      "start_year": 2000,
+      "date_basis": "Practitioner account dates creation to 1999–2000",
+      "summary": "Newark-origin club practice documented as branching from Baltimore Club",
+      "aliases": [
+        "Brick City Club"
+      ],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000006",
+      "label": "Funk Carioca",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "South America",
+      "place": "Rio de Janeiro",
+      "start_year": 1988,
+      "date_basis": "1980s consolidation with 1970s scene antecedents",
+      "summary": "Brazilian electronic funk built through local baile scenes and transatlantic records",
+      "aliases": [
+        "Baile Funk",
+        "Brazilian Funk"
+      ],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000007",
+      "label": "Freestyle",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "New York",
+      "start_year": 1983,
+      "date_basis": "Approximate early-1980s anchor",
+      "summary": "Electro and Latin-urban dance-pop practice",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000008",
+      "label": "Ghetto House",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "Chicago",
+      "start_year": 1990,
+      "date_basis": "Approximate decade anchor",
+      "summary": "Chicago club style with strongly rhythmic minimal tracks",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000009",
+      "label": "Techno",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "Detroit",
+      "start_year": 1985,
+      "date_basis": "Approximate mid-1980s anchor",
+      "summary": "Electronic dance music developed in Detroit",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000010",
+      "label": "Kuduro",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "Africa",
+      "place": "Luanda",
+      "start_year": 1990,
+      "date_basis": "Approximate turn-of-1990s anchor; emergence debated",
+      "summary": "Angolan electronic dance and performance practice produced through collective studio networks",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000011",
+      "label": "Batida",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "Europe",
+      "place": "Lisbon",
+      "start_year": 2008,
+      "date_basis": "Illustrative modern Lisbon electronic context; exact lineage unverified",
+      "summary": "Portuguese-speaking urban electronic production label",
+      "aliases": [],
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "GEN-000012",
+      "label": "Soca",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "Caribbean",
+      "place": "Trinidad and Tobago",
+      "start_year": 1974,
+      "date_basis": "Approximate 1970s contextual anchor",
+      "summary": "Caribbean dance genre with calypso inheritance",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000013",
+      "label": "Zouk",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "Caribbean",
+      "place": "Martinique/Guadeloupe",
+      "start_year": 1980,
+      "date_basis": "Approximate 1980s contextual anchor",
+      "summary": "French Caribbean dance-music practice",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000014",
+      "label": "Semba",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "Africa",
+      "place": "Angola",
+      "start_year": 1950,
+      "date_basis": "Contextual temporal anchor not verified for exact emergence",
+      "summary": "Angolan musical and dance tradition",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000015",
+      "label": "Hip-Hop",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "Bronx",
+      "start_year": 1973,
+      "date_basis": "Approximate 1970s movement emergence anchor",
+      "summary": "Interrelated music, dance and DJ culture",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000016",
+      "label": "Funk",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "United States",
+      "start_year": 1967,
+      "date_basis": "Approximate 1960s consolidation anchor",
+      "summary": "African-American rhythmic music practice",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000017",
+      "label": "150 BPM Funk",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "South America",
+      "place": "Rio de Janeiro",
+      "start_year": 2010,
+      "date_basis": "Provisional 2010s development anchor",
+      "summary": "High-tempo contemporary funk carioca variant",
+      "aliases": [],
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "GEN-000018",
+      "label": "Funk Mandelão",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "South America",
+      "place": "São Paulo",
+      "start_year": 2015,
+      "date_basis": "Provisional 2010s scene anchor",
+      "summary": "Brazilian funk variant identified with São Paulo scenes",
+      "aliases": [],
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "GEN-000019",
+      "label": "Gqom",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "Africa",
+      "place": "Durban",
+      "start_year": 2010,
+      "date_basis": "Approximate 2010s contextual anchor",
+      "summary": "South African electronic club style",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000020",
+      "label": "Amapiano",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "Africa",
+      "place": "South Africa",
+      "start_year": 2014,
+      "date_basis": "Approximate 2010s contextual anchor",
+      "summary": "South African piano-led electronic dance practice",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000021",
+      "label": "Afro House",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "Africa",
+      "place": "Southern Africa",
+      "start_year": 1995,
+      "date_basis": "Highly approximate contextual anchor; geography broad",
+      "summary": "African house family with multiple local developments",
+      "aliases": [],
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "GEN-000022",
+      "label": "Footwork",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "Chicago",
+      "start_year": 2000,
+      "date_basis": "Approximate 2000s anchor",
+      "summary": "Chicago fast footwork dance and electronic production",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000023",
+      "label": "UK Funky",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "Europe",
+      "place": "London",
+      "start_year": 2005,
+      "date_basis": "Approximate mid-2000s anchor",
+      "summary": "UK club practice that draws on multiple dance lineages",
+      "aliases": [],
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "GEN-000024",
+      "label": "Philly Club",
+      "type": "GENRE",
+      "corridor": "black-atlantic",
+      "region": "North America",
+      "place": "Philadelphia",
+      "start_year": 2008,
+      "date_basis": "Provisional mid-2000s/2010s anchor",
+      "summary": "Philadelphia club scene and related styles",
+      "aliases": [],
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "GEN-000030",
+      "label": "Ragtime",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "United States",
+      "start_year": 1895,
+      "date_basis": "Late-19th century contextual anchor",
+      "summary": "Syncopated piano-centred composition and performance",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000031",
+      "label": "Blues",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "United States",
+      "start_year": 1900,
+      "date_basis": "Approximate turn-of-20th century anchor",
+      "summary": "African American song and performance traditions",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000032",
+      "label": "Early Jazz",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "New Orleans",
+      "start_year": 1910,
+      "date_basis": "Approximate early-20th century anchor",
+      "summary": "Early collective improvisatory jazz ensembles",
+      "aliases": [
+        "New Orleans Jazz"
+      ],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000033",
+      "label": "Swing",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "United States",
+      "start_year": 1930,
+      "date_basis": "Approximate 1930s style anchor",
+      "summary": "Big-band jazz dance music and arrangements",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000034",
+      "label": "Bebop",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "New York",
+      "start_year": 1945,
+      "date_basis": "Mid-1940s jazz development anchor",
+      "summary": "Small-combo improvisational jazz with harmonic and rhythmic innovation",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000035",
+      "label": "Cool Jazz",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "United States",
+      "start_year": 1949,
+      "date_basis": "Approximate late-1940s/1950s anchor",
+      "summary": "Jazz styles often associated with restrained textures and arrangement",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000036",
+      "label": "Hard Bop",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "United States",
+      "start_year": 1954,
+      "date_basis": "Approximate mid-1950s anchor",
+      "summary": "Jazz development integrating blues and gospel inflections",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000037",
+      "label": "Modal Jazz",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "United States",
+      "start_year": 1958,
+      "date_basis": "Approximate late-1950s anchor",
+      "summary": "Improvisation structured using modal approaches",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000038",
+      "label": "Free Jazz",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "United States",
+      "start_year": 1960,
+      "date_basis": "Approximate 1960s anchor",
+      "summary": "Improvisatory practice testing formal and harmonic convention",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000039",
+      "label": "Jazz Fusion",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "United States",
+      "start_year": 1969,
+      "date_basis": "Approximate late-1960s anchor",
+      "summary": "Crossing jazz practice with rock and electric instrumentation",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000040",
+      "label": "Soul Jazz",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "United States",
+      "start_year": 1956,
+      "date_basis": "Approximate mid-1950s anchor",
+      "summary": "Jazz related to gospel and blues expressive practices",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000041",
+      "label": "Jazz-Funk",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "United States",
+      "start_year": 1970,
+      "date_basis": "Illustrative 1970s anchor",
+      "summary": "Jazz and funk-oriented rhythmic crossover",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000042",
+      "label": "Latin Jazz",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "Americas",
+      "place": "Americas",
+      "start_year": 1940,
+      "date_basis": "Illustrative 1940s anchor; multiple histories",
+      "summary": "Jazz intersecting Afro-Latin musical traditions",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000043",
+      "label": "Post-Bop",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "United States",
+      "start_year": 1963,
+      "date_basis": "Approximate 1960s anchor",
+      "summary": "Jazz practice integrating developments after bebop",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000044",
+      "label": "Gospel",
+      "type": "GENRE",
+      "corridor": "jazz",
+      "region": "North America",
+      "place": "United States",
+      "start_year": 1930,
+      "date_basis": "Approximate 20th-century stylistic anchor",
+      "summary": "Black American sacred music with multiple precursors",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000050",
+      "label": "Orkes Melayu",
+      "type": "GENRE",
+      "corridor": "indonesia",
+      "region": "Southeast Asia",
+      "place": "Indonesia",
+      "start_year": 1950,
+      "date_basis": "Approximate mid-20th century anchor",
+      "summary": "Malay-band popular music important in dangdut's formation",
+      "aliases": [
+        "Musik Melayu"
+      ],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000051",
+      "label": "Indian Film Music",
+      "type": "GENRE",
+      "corridor": "indonesia",
+      "region": "South Asia",
+      "place": "India",
+      "start_year": 1940,
+      "date_basis": "Illustrative contextual anchor; not a singular-origin claim",
+      "summary": "Film-song practices with broad regional variation",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000052",
+      "label": "Dangdut",
+      "type": "GENRE",
+      "corridor": "indonesia",
+      "region": "Southeast Asia",
+      "place": "Indonesia",
+      "start_year": 1970,
+      "date_basis": "Approximate 1970s commercial consolidation",
+      "summary": "Indonesian popular genre shaped by Malay and other popular music influences",
+      "aliases": [],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000053",
+      "label": "Dangdut Koplo",
+      "type": "GENRE",
+      "corridor": "indonesia",
+      "region": "Southeast Asia",
+      "place": "East Java",
+      "start_year": 1995,
+      "date_basis": "Mid-1990s emergence documented by Weintraub 2013",
+      "summary": "East Javanese regional dangdut with distinctive rhythms and performance aesthetics",
+      "aliases": [
+        "Koplo"
+      ],
+      "status": "EVIDENCED"
+    },
+    {
+      "id": "GEN-000054",
+      "label": "Dangdut Daerah",
+      "type": "GENRE",
+      "corridor": "indonesia",
+      "region": "Southeast Asia",
+      "place": "Indonesia",
+      "start_year": 1990,
+      "date_basis": "Category-level approximate contextual anchor",
+      "summary": "Umbrella category for regional dangdut forms",
+      "aliases": [
+        "Regional Dangdut"
+      ],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000055",
+      "label": "Dangdut Melayu",
+      "type": "GENRE",
+      "corridor": "indonesia",
+      "region": "Southeast Asia",
+      "place": "Riau",
+      "start_year": 1995,
+      "date_basis": "Provisional decade anchor",
+      "summary": "Regional Malay-influenced dangdut practice",
+      "aliases": [],
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "GEN-000056",
+      "label": "Saluang Dangdut",
+      "type": "GENRE",
+      "corridor": "indonesia",
+      "region": "Southeast Asia",
+      "place": "West Sumatra",
+      "start_year": 1995,
+      "date_basis": "Provisional decade anchor",
+      "summary": "Minang-region local dangdut practice",
+      "aliases": [],
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "GEN-000057",
+      "label": "Indonesian Pop",
+      "type": "GENRE",
+      "corridor": "indonesia",
+      "region": "Southeast Asia",
+      "place": "Indonesia",
+      "start_year": 1960,
+      "date_basis": "Approximate contextual decade anchor",
+      "summary": "Broad Indonesian popular music category",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000058",
+      "label": "Middle Eastern Popular Music",
+      "type": "GENRE",
+      "corridor": "indonesia",
+      "region": "West Asia",
+      "place": "Multiple regions",
+      "start_year": 1950,
+      "date_basis": "Approximate mid-20th-century contextual anchor",
+      "summary": "Regional popular-music practices influencing Indonesian forms",
+      "aliases": [],
+      "status": "CONTEXT"
+    },
+    {
+      "id": "GEN-000059",
+      "label": "Indonesian Rock",
+      "type": "GENRE",
+      "corridor": "indonesia",
+      "region": "Southeast Asia",
+      "place": "Indonesia",
+      "start_year": 1970,
+      "date_basis": "Illustrative 1970s anchor",
+      "summary": "Indonesian rock developments",
+      "aliases": [],
+      "status": "CONTEXT"
+    }
+  ],
+  "edges": [
+    {
+      "id": "CLM-000001",
+      "from": "ENT-000001",
+      "to": "GEN-000006",
+      "type": "SCN",
+      "status": "SUPPORTED",
+      "confidence": "HIGH",
+      "period": "1970s–1980s",
+      "mechanism": "Pre-existing Black Rio dance-party networks provided organisational and cultural substrate for funk carioca",
+      "note": "Distinguishes scene genealogy from recorded genre debut",
+      "sources": [
+        {
+          "id": "SRC-000003",
+          "author": "Novaes, Dennis",
+          "year": "2025",
+          "title": "Sonic politics: technique, work and musical production in funk carioca",
+          "url": "https://www.scielo.br/j/vb/a/LCBRksv9HrGrNDMnbtGk7TC/?lang=en",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "SEARCH_EXCERPT_REVIEWED",
+          "locator": "historical overview / bailes black section",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000002",
+      "from": "GEN-000002",
+      "to": "GEN-000006",
+      "type": "FND",
+      "status": "SUPPORTED",
+      "confidence": "HIGH",
+      "period": "1980s",
+      "mechanism": "Miami Bass records circulated in Rio baile networks and shaped electronic funk production",
+      "note": "Not a claim that the Brazilian genre is merely a US derivative",
+      "sources": [
+        {
+          "id": "SRC-000002",
+          "author": "Novaes, Dennis",
+          "year": "2026",
+          "title": "Now you see the funk: the rise of DJs and the technical turn in studies of Rio de Janeiro funk",
+          "url": "https://www.scielo.br/j/vb/a/QnVRPGWKdVp4Zs9cKVgPJQP/?format=html&lang=en",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "SEARCH_EXCERPT_REVIEWED",
+          "locator": "historical literature review / 1980s DJ repertoire",
+          "stance": "SUPPORTS"
+        },
+        {
+          "id": "SRC-000003",
+          "author": "Novaes, Dennis",
+          "year": "2025",
+          "title": "Sonic politics: technique, work and musical production in funk carioca",
+          "url": "https://www.scielo.br/j/vb/a/LCBRksv9HrGrNDMnbtGk7TC/?lang=en",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "SEARCH_EXCERPT_REVIEWED",
+          "locator": "historical overview / 1980s",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000003",
+      "from": "GEN-000001",
+      "to": "GEN-000006",
+      "type": "FND",
+      "status": "SUPPORTED",
+      "confidence": "MEDIUM",
+      "period": "1980s",
+      "mechanism": "Electro records formed part of imported DJ repertoire in the local scene",
+      "note": "Electronic inputs coexist with local cultural histories",
+      "sources": [
+        {
+          "id": "SRC-000002",
+          "author": "Novaes, Dennis",
+          "year": "2026",
+          "title": "Now you see the funk: the rise of DJs and the technical turn in studies of Rio de Janeiro funk",
+          "url": "https://www.scielo.br/j/vb/a/QnVRPGWKdVp4Zs9cKVgPJQP/?format=html&lang=en",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "SEARCH_EXCERPT_REVIEWED",
+          "locator": "historical literature review / 1980s DJ repertoire",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000004",
+      "from": "GEN-000003",
+      "to": "GEN-000004",
+      "type": "FND",
+      "status": "SUPPORTED",
+      "confidence": "MEDIUM",
+      "period": "late 1980s–1990s",
+      "mechanism": "Chicago-house-based dance material contributed to Baltimore Club formation",
+      "note": "Secondary source overview; needs deeper oral history",
+      "sources": [
+        {
+          "id": "SRC-000007",
+          "author": "The FADER",
+          "year": "2015",
+          "title": "This Film Is The Love Letter That Baltimore Club Music Deserves",
+          "url": "https://www.thefader.com/2015/10/28/baltimore-club-music-documentary",
+          "grade": "C",
+          "accessed": "2026-12-02",
+          "access_level": "SEARCH_EXCERPT_REVIEWED",
+          "locator": "article description / emergence of Baltimore Club",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000005",
+      "from": "GEN-000004",
+      "to": "GEN-000005",
+      "type": "GEN",
+      "status": "SUPPORTED",
+      "confidence": "HIGH",
+      "period": "1999–2000",
+      "mechanism": "Baltimore Club records and production grammar brought into Newark by local DJs",
+      "note": "Direct practitioner testimony to genre branching",
+      "sources": [
+        {
+          "id": "SRC-000001",
+          "author": "Saxelby, Ruth",
+          "year": "2014",
+          "title": "The Sky's the Limit: An Oral History of Jersey Club",
+          "url": "https://www.thefader.com/2014/06/12/the-skys-the-limit-an-oral-history-of-jersey-club/",
+          "grade": "A",
+          "accessed": "2026-12-02",
+          "access_level": "FULL_TEXT_READ",
+          "locator": "DJ Tameil and DJ Guy testimony / early scene",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000006",
+      "from": "ENT-000002",
+      "to": "GEN-000005",
+      "type": "SCN",
+      "status": "SUPPORTED",
+      "confidence": "HIGH",
+      "period": "1999–2000s",
+      "mechanism": "Brick City scene and local DJs formed the immediate social production environment",
+      "note": "Not the genre's entire cultural ancestry",
+      "sources": [
+        {
+          "id": "SRC-000001",
+          "author": "Saxelby, Ruth",
+          "year": "2014",
+          "title": "The Sky's the Limit: An Oral History of Jersey Club",
+          "url": "https://www.thefader.com/2014/06/12/the-skys-the-limit-an-oral-history-of-jersey-club/",
+          "grade": "A",
+          "accessed": "2026-12-02",
+          "access_level": "FULL_TEXT_READ",
+          "locator": "DJ Tameil and DJ Guy testimony / Brick City",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000007",
+      "from": "ENT-000004",
+      "to": "GEN-000005",
+      "type": "SCN",
+      "status": "SUPPORTED",
+      "confidence": "HIGH",
+      "period": "1999–2000s",
+      "mechanism": "DJ Tameil is identified by scene participants as an early conduit and creator",
+      "note": "Avoid exclusive sole-founder claim",
+      "sources": [
+        {
+          "id": "SRC-000001",
+          "author": "Saxelby, Ruth",
+          "year": "2014",
+          "title": "The Sky's the Limit: An Oral History of Jersey Club",
+          "url": "https://www.thefader.com/2014/06/12/the-skys-the-limit-an-oral-history-of-jersey-club/",
+          "grade": "A",
+          "accessed": "2026-12-02",
+          "access_level": "FULL_TEXT_READ",
+          "locator": "DJ Guy and DJ Sliink testimony",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000008",
+      "from": "ENT-000003",
+      "to": "GEN-000010",
+      "type": "PRD",
+      "status": "SUPPORTED",
+      "confidence": "HIGH",
+      "period": "2000s–2010s",
+      "mechanism": "Luanda JUPSON studio supported collaborative kuduro production",
+      "note": "Studio contribution, not assertion of a single inventor",
+      "sources": [
+        {
+          "id": "SRC-000005",
+          "author": "Alisch, Stefanie",
+          "year": "2021",
+          "title": "I opened the door to develop kuduro at JUPSON: Music Studios as Spaces of Collective Creativity in the Context of Electronic Dance Music in Angola",
+          "url": "https://edoc.hu-berlin.de/items/6c01c8fb-6453-4f56-a449-c1336a88394a",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "ABSTRACT_READ",
+          "locator": "Abstract / JUPSON studio analysis",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000009",
+      "from": "ENT-000007",
+      "to": "GEN-000010",
+      "type": "SCN",
+      "status": "SUPPORTED",
+      "confidence": "HIGH",
+      "period": "2000s–2010s",
+      "mechanism": "Luanda studio networks sustained shared kuduro creativity",
+      "note": "Ethnographic account of production practice",
+      "sources": [
+        {
+          "id": "SRC-000005",
+          "author": "Alisch, Stefanie",
+          "year": "2021",
+          "title": "I opened the door to develop kuduro at JUPSON: Music Studios as Spaces of Collective Creativity in the Context of Electronic Dance Music in Angola",
+          "url": "https://edoc.hu-berlin.de/items/6c01c8fb-6453-4f56-a449-c1336a88394a",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "ABSTRACT_READ",
+          "locator": "Abstract / Luanda creative networks",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000010",
+      "from": "GEN-000033",
+      "to": "GEN-000034",
+      "type": "REA",
+      "status": "SUPPORTED",
+      "confidence": "MEDIUM",
+      "period": "1940s",
+      "mechanism": "Bebop developed partly in response to prevailing swing forms and big-band conventions",
+      "note": "Historical simplification; transition is not exclusive",
+      "sources": [
+        {
+          "id": "SRC-000004",
+          "author": "Smithsonian Music",
+          "year": "2015",
+          "title": "Jazz",
+          "url": "https://music.si.edu/story/jazz/",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "SEARCH_EXCERPT_REVIEWED",
+          "locator": "Bebop historical development section",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000011",
+      "from": "GEN-000034",
+      "to": "GEN-000035",
+      "type": "FND",
+      "status": "SUPPORTED",
+      "confidence": "MEDIUM",
+      "period": "late 1940s–1950s",
+      "mechanism": "Cool jazz developed amid post-bebop stylistic experimentation",
+      "note": "Multi-directional history requires future refinement",
+      "sources": [
+        {
+          "id": "SRC-000004",
+          "author": "Smithsonian Music",
+          "year": "2015",
+          "title": "Jazz",
+          "url": "https://music.si.edu/story/jazz/",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "SEARCH_EXCERPT_REVIEWED",
+          "locator": "Post-bebop and cool jazz section",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000012",
+      "from": "GEN-000034",
+      "to": "GEN-000036",
+      "type": "FND",
+      "status": "SUPPORTED",
+      "confidence": "MEDIUM",
+      "period": "1950s",
+      "mechanism": "Hard bop developed in the post-bebop idiom while drawing on other practices",
+      "note": "Not the only input",
+      "sources": [
+        {
+          "id": "SRC-000004",
+          "author": "Smithsonian Music",
+          "year": "2015",
+          "title": "Jazz",
+          "url": "https://music.si.edu/story/jazz/",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "SEARCH_EXCERPT_REVIEWED",
+          "locator": "Hard bop historical development section",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000013",
+      "from": "GEN-000035",
+      "to": "GEN-000036",
+      "type": "REA",
+      "status": "SUPPORTED",
+      "confidence": "HIGH",
+      "period": "1950s",
+      "mechanism": "Hard bop was interpreted partly as an East Coast response to cool jazz",
+      "note": "Historical framing from Smithsonian",
+      "sources": [
+        {
+          "id": "SRC-000004",
+          "author": "Smithsonian Music",
+          "year": "2015",
+          "title": "Jazz",
+          "url": "https://music.si.edu/story/jazz/",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "SEARCH_EXCERPT_REVIEWED",
+          "locator": "Hard bop / East Coast response passage",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000014",
+      "from": "GEN-000036",
+      "to": "GEN-000040",
+      "type": "FND",
+      "status": "SUPPORTED",
+      "confidence": "HIGH",
+      "period": "1950s–1960s",
+      "mechanism": "Hard bop practice was associated with gospel and blues-inflected soul-jazz developments",
+      "note": "Avoid implying a single one-to-one descendant",
+      "sources": [
+        {
+          "id": "SRC-000004",
+          "author": "Smithsonian Music",
+          "year": "2015",
+          "title": "Jazz",
+          "url": "https://music.si.edu/story/jazz/",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "SEARCH_EXCERPT_REVIEWED",
+          "locator": "Hard bop and soul jazz passage",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000015",
+      "from": "GEN-000044",
+      "to": "GEN-000040",
+      "type": "FND",
+      "status": "SUPPORTED",
+      "confidence": "HIGH",
+      "period": "1950s–1960s",
+      "mechanism": "Gospel vocabulary and spiritual traditions contributed to soul-jazz expression",
+      "note": "Genre-to-genre influence within a wider community practice",
+      "sources": [
+        {
+          "id": "SRC-000004",
+          "author": "Smithsonian Music",
+          "year": "2015",
+          "title": "Jazz",
+          "url": "https://music.si.edu/story/jazz/",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "SEARCH_EXCERPT_REVIEWED",
+          "locator": "Hard bop and soul jazz passage",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000016",
+      "from": "GEN-000052",
+      "to": "GEN-000053",
+      "type": "GEN",
+      "status": "SUPPORTED",
+      "confidence": "HIGH",
+      "period": "mid-1990s",
+      "mechanism": "East Java performers developed a regionally distinctive dangdut koplo practice",
+      "note": "Fieldwork-supported emergence",
+      "sources": [
+        {
+          "id": "SRC-000006",
+          "author": "Weintraub, Andrew N.",
+          "year": "2013",
+          "title": "The Sound and Spectacle of Dangdut Koplo: Genre and Counter-Genre in East Java, Indonesia",
+          "url": "https://dangdutstudies.com/andrew-n-weintraub-the-sound-and-spectacle-of-dangdut-koplo-genre-and-counter-genre-in-east-java-indonesia/",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "ABSTRACT_READ",
+          "locator": "Abstract / regional development section",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000017",
+      "from": "ENT-000006",
+      "to": "GEN-000053",
+      "type": "SCN",
+      "status": "SUPPORTED",
+      "confidence": "HIGH",
+      "period": "1990s–2000s",
+      "mechanism": "Regional East Java production and performance scenes consolidated koplo",
+      "note": "Peer-reviewed ethnographic fieldwork",
+      "sources": [
+        {
+          "id": "SRC-000006",
+          "author": "Weintraub, Andrew N.",
+          "year": "2013",
+          "title": "The Sound and Spectacle of Dangdut Koplo: Genre and Counter-Genre in East Java, Indonesia",
+          "url": "https://dangdutstudies.com/andrew-n-weintraub-the-sound-and-spectacle-of-dangdut-koplo-genre-and-counter-genre-in-east-java-indonesia/",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "ABSTRACT_READ",
+          "locator": "Abstract / East Java fieldwork 2007–2012",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000018",
+      "from": "GEN-000050",
+      "to": "GEN-000052",
+      "type": "FND",
+      "status": "SUPPORTED",
+      "confidence": "MEDIUM",
+      "period": "1950s–1970s",
+      "mechanism": "Orkes Melayu formed a major musical-historical substrate for commercial dangdut",
+      "note": "Specific oral and musical evidence warrants further study",
+      "sources": [
+        {
+          "id": "SRC-000006",
+          "author": "Weintraub, Andrew N.",
+          "year": "2013",
+          "title": "The Sound and Spectacle of Dangdut Koplo: Genre and Counter-Genre in East Java, Indonesia",
+          "url": "https://dangdutstudies.com/andrew-n-weintraub-the-sound-and-spectacle-of-dangdut-koplo-genre-and-counter-genre-in-east-java-indonesia/",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "ABSTRACT_READ",
+          "locator": "Historical introduction to dangdut / Malay-band roots",
+          "stance": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "id": "CLM-000019",
+      "from": "GEN-000054",
+      "to": "GEN-000053",
+      "type": "ISA",
+      "status": "SUPPORTED",
+      "confidence": "HIGH",
+      "period": "1990s onward",
+      "mechanism": "Koplo is documented as a regional form of dangdut",
+      "note": "Taxonomic membership only; not causal descent",
+      "sources": [
+        {
+          "id": "SRC-000006",
+          "author": "Weintraub, Andrew N.",
+          "year": "2013",
+          "title": "The Sound and Spectacle of Dangdut Koplo: Genre and Counter-Genre in East Java, Indonesia",
+          "url": "https://dangdutstudies.com/andrew-n-weintraub-the-sound-and-spectacle-of-dangdut-koplo-genre-and-counter-genre-in-east-java-indonesia/",
+          "grade": "B",
+          "accessed": "2026-12-02",
+          "access_level": "ABSTRACT_READ",
+          "locator": "Abstract / dangdut daerah designation",
+          "stance": "SUPPORTS"
+        }
+      ]
+    }
+  ]
+}

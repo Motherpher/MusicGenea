@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1017">
+  <meta name="description" content="MusicGenea: a living, source-linked atlas of music genre genealogy and cultural transmission.">
+  <title>MusicGenea — Global Music Genealogy Atlas</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to atlas</a>
+  <header class="masthead">
+    <div class="brand">
+      <div class="mark" aria-hidden="true"><span>m</span><span class="mark-dot"></span></div>
+      <div><p class="eyebrow">MOTHERPHER / RESEARCH LAB</p><h1>MusicGenea<span class="accent">.</span></h1></div>
+    </div>
+    <div class="header-meta"><span class="small-tag">ALPHA / v0.1</span><a href="https://github.com/Motherpher/MusicGenea" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
+  </header>
+  <main id="main">
+    <section class="intro">
+      <div>
+        <p class="overline">GLOBAL MUSIC GENEALOGY ATLAS <span class="muted">/ EXPLORATORY CORPUS</span></p>
+        <h2>Every sound has a history.<br><em>Not one straight line.</em></h2>
+      </div>
+      <p class="lede">Trace musical ancestry, scene transmission and cultural exchange across a living, evidence-linked network. Connections are researched claims — not mere similarity.</p>
+    </section>
+    <div class="statusline" role="note">Research pilot, not final historical certification. Some citations await full HARP source audit. Timeline years are approximate anchors.</div>
+    <section class="workspace" aria-label="Atlas explorer">
+      <div class="explore">
+        <div class="toolbar">
+          <div class="views" role="group" aria-label="Display mode">
+            <button type="button" class="view active" data-view="network" aria-pressed="true">Network</button>
+            <button type="button" class="view" data-view="timeline" aria-pressed="false">Timeline</button>
+            <button type="button" class="view" data-view="regions" aria-pressed="false">Regions</button>
+          </div>
+          <div class="viewer-actions">
+            <button id="zoomOut" aria-label="Zoom out" title="Zoom out">−</button>
+            <button id="resetZoom" aria-label="Reset zoom" title="Reset zoom">⌂</button>
+            <button id="zoomIn" aria-label="Zoom in" title="Zoom in">+</button>
+            <button id="export" title="Export diagram as SVG">Export SVG ↗</button>
+          </div>
+        </div>
+        <div class="filters">
+          <label>Research corridor
+            <select id="corridor">
+              <option value="black-atlantic">Black Atlantic clubs</option>
+              <option value="jazz">Jazz evolution</option>
+              <option value="indonesia">Indonesian dangdut</option>
+              <option value="all">All corridors</option>
+            </select>
+          </label>
+          <label>Connection
+            <select id="relation"><option value="all">All types</option></select>
+          </label>
+          <label>Confidence
+            <select id="confidence">
+              <option value="all">All supported</option>
+              <option value="HIGH">High only</option>
+              <option value="MEDIUM">Medium only</option>
+            </select>
+          </label>
+          <label class="search-label">Search genre / scene
+            <input id="search" type="search" autocomplete="off" placeholder="e.g. Kuduro, Koplo, Newark">
+          </label>
+        </div>
+        <div class="canvas-wrap">
+          <div class="canvas-head">
+            <p id="viewCaption">NETWORK / GENRES, SCENES & RELATIONSHIPS</p>
+            <p id="counts" aria-live="polite">Loading…</p>
+          </div>
+          <svg id="map" viewBox="0 0 1100 660" role="img" aria-labelledby="map-title map-desc" tabindex="0">
+            <title id="map-title">MusicGenea relationship network</title>
+            <desc id="map-desc">Interactive genre diagram. Use node list below if the graphic is not accessible.</desc>
+          </svg>
+          <div class="canvas-footer">
+            <div class="legend"><span><i class="swatch supported"></i> Documented relationship</span><span><i class="swatch medium"></i> Medium confidence</span><span><i class="swatch entity"></i> Scene/person/venue</span></div>
+            <p>Click a node or relation • Mousewheel to zoom • Drag empty space to pan</p>
+          </div>
+        </div>
+      </div>
+      <aside class="inspector" aria-label="Selected genre and research evidence">
+        <div class="inspector-heading"><span class="overline">RESEARCH INSPECTOR</span><span class="statusdot" aria-hidden="true"></span></div>
+        <div id="detail" aria-live="polite"><p class="muted">Select a node to explore its claims and sources.</p></div>
+      </aside>
+    </section>
+    <section class="text-fallback" aria-labelledby="directory-title">
+      <div class="directory-head"><div><p class="overline">ALTERNATIVE NAVIGATION</p><h3 id="directory-title">Explore the directory</h3></div><p>Searchable selection of the visible nodes. All relationships are accessible from the research inspector.</p></div>
+      <div id="directory" class="directory" role="list"></div>
+    </section>
+    <section class="closing">
+      <div><p class="overline">HOW TO READ THIS MAP</p><h3>A hypothesis is not a lineage.</h3></div>
+      <p>Colour groups geography; arrows describe historically documented directions of transmission. “Supported” is a provisional corpus state, not final editorial clearance. Undocumented possibilities are retained in the research queue, not silently turned into arrows.</p>
+      <a href="https://github.com/Motherpher/MusicGenea/blob/main/docs/ONTOLOGY.md" target="_blank" rel="noopener noreferrer">Read the research method ↗</a>
+    </section>
+  </main>
+  <footer><span>MusicGenea / Motherpher · A living research graph</span><span>Source-linked • Revisable • Never finished</span></footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+name: MusicGenea corpus and atlas QA
+on:
+  push:
+    paths:
+      - "data/**"
+      - "config/**"
+      - "scripts/**"
+      - "tests/**"
+      - "app/**"
+      - ".github/workflows/musicgenea-qa.yml"
+  pull_request:
+    paths:
+      - "data/**"
+      - "config/**"
+      - "scripts/**"
+      - "tests/**"
+      - "app/**"
+      - ".github/workflows/musicgenea-qa.yml"
+permissions:
+  contents: read
+jobs:
+  corpus:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate source and evidence graph
+        run: python3 scripts/validate.py
+      - name: Run pipeline and negative-path tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Rebuild static atlas export
+        run: python3 scripts/build.py
+      - name: Verify checked-in export reproducibility
+        run: git diff --exit-code -- app/graph.json
