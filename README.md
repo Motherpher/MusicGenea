@@ -25,10 +25,13 @@ The build reads CSV files in `data/canonical/` and emits `app/graph.json`. All e
 
 ## Navigation
 - `docs/ONTOLOGY.md`: entity and historical relationship semantics
+- `docs/REFERENCE-LANDSCAPE.md`: comparison of supplied music-map, jazz-tree and community references
 - `docs/SOURCE-PROTOCOL.md`: HARP-aligned evidence audit and rights
 - `docs/CULTURAL-INTEGRITY.md`: representation and non-extractive practices
 - `docs/RESEARCH-CORRIDORS.md`: source-grounded initial corridors and limitations
 - `docs/OPERATIONS.md`: data-entry to publication lifecycle, governance and commands
+- `docs/USER-GUIDE.md`: navigation and evidence inspection instructions
+- `docs/ATLAS-UX.md`: implemented and future product interaction contract
 - `docs/WORK-PACKAGES.md`: MG-WP01–03 scope and acceptance
 - `data/`: canonical, staging and provenance
 - `scripts/`: zero-dependency build and tests

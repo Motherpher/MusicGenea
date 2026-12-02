@@ -9,7 +9,7 @@ The illustrated dense tree brings periods, musicians and stylistic movements tog
 Reference: https://m.musicmap.info/
 Transfer: multi-level zoom, chronological anchors, differentiated influence links and descriptions; capability to inspect one branch without losing the global history. Avoid copying Musicmap's text, graph or arrangement; its copyright policy does not itself permit wholesale reuse. MusicGenea's independently maintained evidence graph is *unbounded* while rendered views are intentionally filtered.
 
-## 3. Reebee / Peter van Bart? No: Reebee Garofalo
+## 3. Reebee — Garofalo's rock/pop genealogy
 Reference: https://reebee.net/rock-genealogy
 Transfer: historical overlap between artist trajectories and popular music style families. Preserve documentation of who actually worked in scenes, labels, venues and recordings. Do not equate any single artist/recording with the origin of a genre. The published charts are third-party creative material, not licensed bulk input.
 
