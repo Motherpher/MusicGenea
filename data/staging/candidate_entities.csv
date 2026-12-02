@@ -1,0 +1,4 @@
+id,label,type,reason
+CAN-GEN-001,Batida substyles,GENRE,Requires locally grounded identification
+CAN-GEN-002,Contemporary Brazilian funk subgenres,GENRE,Verify labels and emergence dates
+CAN-GEN-003,Saluang Dangdut,GENRE,Require regional source and performer testimony

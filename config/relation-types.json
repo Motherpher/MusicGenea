@@ -1,0 +1,80 @@
+{
+  "version": "1.0",
+  "types": {
+    "GEN": {
+      "label": "Direct descent",
+      "causal": true,
+      "directed": true
+    },
+    "FND": {
+      "label": "Foundational influence",
+      "causal": true,
+      "directed": true
+    },
+    "HYB": {
+      "label": "Hybridisation contribution",
+      "causal": true,
+      "directed": true
+    },
+    "RHY": {
+      "label": "Rhythmic inheritance",
+      "causal": true,
+      "directed": true
+    },
+    "SON": {
+      "label": "Sonic influence",
+      "causal": true,
+      "directed": true
+    },
+    "PRD": {
+      "label": "Production-method transfer",
+      "causal": true,
+      "directed": true
+    },
+    "TEC": {
+      "label": "Technological enablement",
+      "causal": true,
+      "directed": true
+    },
+    "SCN": {
+      "label": "Scene transmission",
+      "causal": true,
+      "directed": true
+    },
+    "MIG": {
+      "label": "Diasporic transmission",
+      "causal": true,
+      "directed": true
+    },
+    "SAM": {
+      "label": "Documented sample",
+      "causal": true,
+      "directed": true
+    },
+    "XPL": {
+      "label": "Later cross-pollination",
+      "causal": true,
+      "directed": true
+    },
+    "REV": {
+      "label": "Revival",
+      "causal": true,
+      "directed": true
+    },
+    "REA": {
+      "label": "Reaction/counter-genre",
+      "causal": true,
+      "directed": true
+    },
+    "AFF": {
+      "label": "Similarity without established causation",
+      "causal": false,
+      "directed": false
+    },
+    "ISA": {
+      "label": "Classification membership",
+      "causal": false,
+      "directed": true
+    }
+  }
+}

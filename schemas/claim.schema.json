@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MusicGenea historical claim",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "from_id",
+    "to_id",
+    "relation",
+    "status",
+    "confidence",
+    "period",
+    "mechanism"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^CLM-[0-9]{6}$"
+    },
+    "from_id": {
+      "type": "string",
+      "pattern": "^(GEN|ENT)-[0-9]{6}$"
+    },
+    "to_id": {
+      "type": "string",
+      "pattern": "^(GEN|ENT)-[0-9]{6}$"
+    },
+    "relation": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "PROPOSED",
+        "UNDER_REVIEW",
+        "SUPPORTED",
+        "CONTESTED",
+        "REFUTED",
+        "SUPERSEDED",
+        "WITHDRAWN"
+      ]
+    },
+    "confidence": {
+      "enum": [
+        "HIGH",
+        "MEDIUM",
+        "LOW",
+        "UNRESOLVED"
+      ]
+    },
+    "period": {
+      "type": "string"
+    },
+    "mechanism": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    }
+  }
+}

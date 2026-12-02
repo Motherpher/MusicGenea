@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MusicGenea bibliographic source",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "author",
+    "year",
+    "title",
+    "url",
+    "accessed",
+    "grade",
+    "rights"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^SRC-[0-9]{6}$"
+    },
+    "author": {
+      "type": "string"
+    },
+    "year": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "accessed": {
+      "type": "string",
+      "format": "date"
+    },
+    "grade": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rights": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Motherpher/MusicGenea/schemas/genre.schema.json",
+  "title": "MusicGenea genre export",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "label",
+    "corridor",
+    "region",
+    "place",
+    "start_year",
+    "date_basis",
+    "summary"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^GEN-[0-9]{6}$"
+    },
+    "label": {
+      "type": "string",
+      "minLength": 2
+    },
+    "corridor": {
+      "enum": [
+        "black-atlantic",
+        "jazz",
+        "indonesia"
+      ]
+    },
+    "region": {
+      "type": "string"
+    },
+    "place": {
+      "type": "string"
+    },
+    "start_year": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1500,
+      "maximum": 2100
+    },
+    "date_basis": {
+      "type": "string",
+      "minLength": 5
+    },
+    "summary": {
+      "type": "string"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "enum": [
+        "CONTEXT",
+        "EVIDENCED",
+        "CANDIDATE"
+      ]
+    }
+  }
+}

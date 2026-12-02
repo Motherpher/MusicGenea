@@ -1,0 +1,20 @@
+id,from_id,to_id,relation,status,confidence,period,mechanism,note
+CLM-000001,ENT-000001,GEN-000006,SCN,SUPPORTED,HIGH,1970s–1980s,Pre-existing Black Rio dance-party networks provided organisational and cultural substrate for funk carioca,Distinguishes scene genealogy from recorded genre debut
+CLM-000002,GEN-000002,GEN-000006,FND,SUPPORTED,HIGH,1980s,Miami Bass records circulated in Rio baile networks and shaped electronic funk production,Not a claim that the Brazilian genre is merely a US derivative
+CLM-000003,GEN-000001,GEN-000006,FND,SUPPORTED,MEDIUM,1980s,Electro records formed part of imported DJ repertoire in the local scene,Electronic inputs coexist with local cultural histories
+CLM-000004,GEN-000003,GEN-000004,FND,SUPPORTED,MEDIUM,late 1980s–1990s,Chicago-house-based dance material contributed to Baltimore Club formation,Secondary source overview; needs deeper oral history
+CLM-000005,GEN-000004,GEN-000005,GEN,SUPPORTED,HIGH,1999–2000,Baltimore Club records and production grammar brought into Newark by local DJs,Direct practitioner testimony to genre branching
+CLM-000006,ENT-000002,GEN-000005,SCN,SUPPORTED,HIGH,1999–2000s,Brick City scene and local DJs formed the immediate social production environment,Not the genre's entire cultural ancestry
+CLM-000007,ENT-000004,GEN-000005,SCN,SUPPORTED,HIGH,1999–2000s,DJ Tameil is identified by scene participants as an early conduit and creator,Avoid exclusive sole-founder claim
+CLM-000008,ENT-000003,GEN-000010,PRD,SUPPORTED,HIGH,2000s–2010s,Luanda JUPSON studio supported collaborative kuduro production,"Studio contribution, not assertion of a single inventor"
+CLM-000009,ENT-000007,GEN-000010,SCN,SUPPORTED,HIGH,2000s–2010s,Luanda studio networks sustained shared kuduro creativity,Ethnographic account of production practice
+CLM-000010,GEN-000033,GEN-000034,REA,SUPPORTED,MEDIUM,1940s,Bebop developed partly in response to prevailing swing forms and big-band conventions,Historical simplification; transition is not exclusive
+CLM-000011,GEN-000034,GEN-000035,FND,SUPPORTED,MEDIUM,late 1940s–1950s,Cool jazz developed amid post-bebop stylistic experimentation,Multi-directional history requires future refinement
+CLM-000012,GEN-000034,GEN-000036,FND,SUPPORTED,MEDIUM,1950s,Hard bop developed in the post-bebop idiom while drawing on other practices,Not the only input
+CLM-000013,GEN-000035,GEN-000036,REA,SUPPORTED,HIGH,1950s,Hard bop was interpreted partly as an East Coast response to cool jazz,Historical framing from Smithsonian
+CLM-000014,GEN-000036,GEN-000040,FND,SUPPORTED,HIGH,1950s–1960s,Hard bop practice was associated with gospel and blues-inflected soul-jazz developments,Avoid implying a single one-to-one descendant
+CLM-000015,GEN-000044,GEN-000040,FND,SUPPORTED,HIGH,1950s–1960s,Gospel vocabulary and spiritual traditions contributed to soul-jazz expression,Genre-to-genre influence within a wider community practice
+CLM-000016,GEN-000052,GEN-000053,GEN,SUPPORTED,HIGH,mid-1990s,East Java performers developed a regionally distinctive dangdut koplo practice,Fieldwork-supported emergence
+CLM-000017,ENT-000006,GEN-000053,SCN,SUPPORTED,HIGH,1990s–2000s,Regional East Java production and performance scenes consolidated koplo,Peer-reviewed ethnographic fieldwork
+CLM-000018,GEN-000050,GEN-000052,FND,SUPPORTED,MEDIUM,1950s–1970s,Orkes Melayu formed a major musical-historical substrate for commercial dangdut,Specific oral and musical evidence warrants further study
+CLM-000019,GEN-000054,GEN-000053,ISA,SUPPORTED,HIGH,1990s onward,Koplo is documented as a regional form of dangdut,Taxonomic membership only; not causal descent

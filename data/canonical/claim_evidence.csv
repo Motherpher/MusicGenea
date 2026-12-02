@@ -1,0 +1,21 @@
+id,claim_id,source_ref,stance,locator,interpretation
+EVD-000001,CLM-000001,SRC-000003,SUPPORTS,historical overview / bailes black section,1970s baile antecedents to later funk production
+EVD-000002,CLM-000002,SRC-000002,SUPPORTS,historical literature review / 1980s DJ repertoire,Miami Bass exposure in Rio's club circuit
+EVD-000003,CLM-000002,SRC-000003,SUPPORTS,historical overview / 1980s,Miami Bass contributes formal production inputs
+EVD-000004,CLM-000003,SRC-000002,SUPPORTS,historical literature review / 1980s DJ repertoire,Electro among transatlantic genres entering Rio
+EVD-000005,CLM-000004,SRC-000007,SUPPORTS,article description / emergence of Baltimore Club,Chicago house used as a model for Baltimore Club
+EVD-000006,CLM-000005,SRC-000001,SUPPORTS,DJ Tameil and DJ Guy testimony / early scene,Direct evidence for Baltimore-to-Newark transmission
+EVD-000007,CLM-000006,SRC-000001,SUPPORTS,DJ Tameil and DJ Guy testimony / Brick City,Newark scene origin and naming
+EVD-000008,CLM-000007,SRC-000001,SUPPORTS,DJ Guy and DJ Sliink testimony,"DJ Tameil participant role, not exclusive originator"
+EVD-000009,CLM-000008,SRC-000005,SUPPORTS,Abstract / JUPSON studio analysis,Collaborative studio production supported kuduro output
+EVD-000010,CLM-000009,SRC-000005,SUPPORTS,Abstract / Luanda creative networks,Studio networks were social spaces sustaining kuduro
+EVD-000011,CLM-000010,SRC-000004,SUPPORTS,Bebop historical development section,Post-swing innovation
+EVD-000012,CLM-000011,SRC-000004,SUPPORTS,Post-bebop and cool jazz section,Bebop to cool relationship as broad interpretive account
+EVD-000013,CLM-000012,SRC-000004,SUPPORTS,Hard bop historical development section,Hard bop relates to prior bebop idiom
+EVD-000014,CLM-000013,SRC-000004,SUPPORTS,Hard bop / East Coast response passage,Direct Smithsonian comparison
+EVD-000015,CLM-000014,SRC-000004,SUPPORTS,Hard bop and soul jazz passage,Art Blakey and Horace Silver context
+EVD-000016,CLM-000015,SRC-000004,SUPPORTS,Hard bop and soul jazz passage,Gospel/spirituals brought into soul jazz
+EVD-000017,CLM-000016,SRC-000006,SUPPORTS,Abstract / regional development section,Koplo as offshoot of dangdut in East Java
+EVD-000018,CLM-000017,SRC-000006,SUPPORTS,Abstract / East Java fieldwork 2007–2012,Regional scene implicated in musical development
+EVD-000019,CLM-000018,SRC-000006,SUPPORTS,Historical introduction to dangdut / Malay-band roots,Orkes Melayu predecessor to dangdut
+EVD-000020,CLM-000019,SRC-000006,SUPPORTS,Abstract / dangdut daerah designation,Koplo classified as regional dangdut

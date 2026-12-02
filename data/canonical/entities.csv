@@ -1,0 +1,8 @@
+id,type,label,corridor,region,place,summary,source_hint
+ENT-000001,SCENE,Black Rio baile circuit,black-atlantic,South America,Rio de Janeiro,1970s Black Rio dance-party networks and sound systems preceding funk carioca,SRC-000002
+ENT-000002,SCENE,Brick City club scene,black-atlantic,North America,Newark,Newark DJ and local club network supporting Jersey Club,SRC-000001
+ENT-000003,VENUE,JUPSON Studio,black-atlantic,Africa,Luanda,Kuduro recording studio analysed as social space of collective production,SRC-000005
+ENT-000004,PERSON,DJ Tameil,black-atlantic,North America,Newark,Producer and DJ cited in early Jersey Club scene histories,SRC-000001
+ENT-000005,TECHNOLOGY,Roland TR-808,black-atlantic,Global,Multiple regions,Drum machine connected to multiple electronic dance lineages; specific causal edges require investigation,
+ENT-000006,SCENE,East Java koplo scene,indonesia,Southeast Asia,East Java,Regional performance and production environment of dangdut koplo,SRC-000006
+ENT-000007,SCENE,Luanda kuduro studios,black-atlantic,Africa,Luanda,Collective recording and creative networks sustaining kuduro,SRC-000005

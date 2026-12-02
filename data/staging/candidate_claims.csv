@@ -1,0 +1,12 @@
+id,from_id,to_id,relation,status,research_question
+CAN-000001,GEN-000004,GEN-000006,XPL,PROPOSED,Later Baltimore/Brazil club exchanges require direct dated evidence
+CAN-000002,GEN-000005,GEN-000006,XPL,PROPOSED,Jersey/Brazilian cross-pollination plausible but not yet established
+CAN-000003,GEN-000014,GEN-000010,RHY,UNDER_REVIEW,Semba contribution to kuduro needs a documented musical mechanism
+CAN-000004,GEN-000013,GEN-000010,FND,PROPOSED,Zouk influence requires historical source and period
+CAN-000005,GEN-000012,GEN-000010,FND,PROPOSED,Soca link requires practitioner accounts
+CAN-000006,GEN-000010,GEN-000011,GEN,UNDER_REVIEW,Lisbon batida terminology and timeline require scene-level research
+CAN-000007,GEN-000010,GEN-000019,XPL,PROPOSED,Kuduro to Gqom direct influence should not be inferred from sonic resemblance
+CAN-000008,GEN-000019,GEN-000020,GEN,PROPOSED,Gqom to Amapiano evolution is not assumed
+CAN-000009,GEN-000051,GEN-000050,FND,PROPOSED,Indian film influence on Orkes Melayu requires bounded scholarly citation
+CAN-000010,GEN-000039,GEN-000041,FND,PROPOSED,Jazz fusion to jazz-funk genealogy requires chronology and evidence
+CAN-000011,ENT-000005,GEN-000002,TEC,PROPOSED,Roland TR-808 role must be documented at recording/production level
