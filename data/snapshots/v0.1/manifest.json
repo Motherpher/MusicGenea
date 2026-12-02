@@ -1,0 +1,30 @@
+{
+  "snapshot_id": "MG-PILOT-2026-12-02",
+  "schema_version": "1.0",
+  "snapshot_kind": "canonical-graph-compilation",
+  "data_source": "data/canonical/",
+  "compiled_export": "app/graph.json",
+  "export_sha256": "796687d29cb56f7d641afdc9800a96cfebf07189d4c77b5d89854ce7b9383c7e",
+  "baseline_commit": "adbd5ad9600a8cf6805dff5d38af3b75ffd28c1d",
+  "source_cutoff": "2026-12-02",
+  "status": "RESEARCH_ALPHA_NOT_EDITORIALLY_CLEARED",
+  "metrics": {
+    "canonical_genres": 41,
+    "contextual_entities": 7,
+    "staged_genres": 8,
+    "provisional_supported_claims": 19,
+    "evidence_links": 20,
+    "source_records": 10,
+    "staged_relations": 11
+  },
+  "verification": {
+    "structural_validation": "PASS",
+    "unit_tests": "5/5 PASS",
+    "deterministic_export": "PASS",
+    "browser_desktop": "PASS",
+    "browser_mobile": "PASS",
+    "github_actions": "NOT_OBSERVED",
+    "full_harp_audit": "PENDING",
+    "public_deployment": "NOT_PERFORMED"
+  }
+}
