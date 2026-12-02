@@ -63,7 +63,7 @@ def validate(root=ROOT, quiet=False):
             errors.append(f"{g['id']}: invalid genre ID")
         if g["corridor"] not in CORRIDORS:
             errors.append(f"{g['id']}: invalid corridor")
-        if g["status"] not in {"CONTEXT", "EVIDENCED", "CANDIDATE"}:
+        if g["status"] not in {"CONTEXT", "EVIDENCED"}:
             errors.append(f"{g['id']}: invalid record status")
         if g["start_year"]:
             try:
@@ -137,13 +137,25 @@ def validate(root=ROOT, quiet=False):
             warnings.append(f"{claim_id}: D-grade source needs non-load-bearing review")
         if any(refs[e["source_ref"]]["verified_access"] != "FULL_TEXT_READ" for e in linked):
             warnings.append(f"{claim_id}: complete RefA source audit pending")
+    staged_genres_path = root / "data/staging/candidate_genres.csv"
+    staged_ids = set()
+    if staged_genres_path.exists():
+        staged_genres = load_csv(staged_genres_path)
+        staged_ids = {row["id"] for row in staged_genres}
+        if len(staged_ids) != len(staged_genres):
+            errors.append("Staging genres: duplicate IDs")
+        if staged_ids & node_ids:
+            errors.append("Staging genres: canonical ID collision")
+        for genre in staged_genres:
+            if genre["status"] != "CANDIDATE":
+                errors.append(f"{genre['id']}: staging genre must have CANDIDATE status")
     cand_path = root / "data/staging/candidate_claims.csv"
     if cand_path.exists():
         candidates = load_csv(cand_path)
         for c in candidates:
             if c["status"] == "SUPPORTED":
                 errors.append(f"{c['id']}: staging claim cannot be SUPPORTED")
-            if c["from_id"] not in node_ids or c["to_id"] not in node_ids:
+            if c["from_id"] not in node_ids | staged_ids or c["to_id"] not in node_ids | staged_ids:
                 errors.append(f"{c['id']}: staging endpoint invalid")
             if c["relation"] not in valid_types:
                 errors.append(f"{c['id']}: staging relation invalid")

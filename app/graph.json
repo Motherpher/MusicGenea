@@ -3,7 +3,7 @@
     "id": "MG-PILOT-2026-12-02",
     "generated_from": "data/canonical",
     "release_status": "RESEARCH_ALPHA_NOT_EDITORIALLY_CLEARED",
-    "node_count": 56,
+    "node_count": 48,
     "edge_count": 19,
     "research_note": "Supported pilot claims have source pointers; several are pending full HARP RefA review."
   },
@@ -241,19 +241,6 @@
       "status": "EVIDENCED"
     },
     {
-      "id": "GEN-000011",
-      "label": "Batida",
-      "type": "GENRE",
-      "corridor": "black-atlantic",
-      "region": "Europe",
-      "place": "Lisbon",
-      "start_year": 2008,
-      "date_basis": "Illustrative modern Lisbon electronic context; exact lineage unverified",
-      "summary": "Portuguese-speaking urban electronic production label",
-      "aliases": [],
-      "status": "CANDIDATE"
-    },
-    {
       "id": "GEN-000012",
       "label": "Soca",
       "type": "GENRE",
@@ -319,32 +306,6 @@
       "status": "CONTEXT"
     },
     {
-      "id": "GEN-000017",
-      "label": "150 BPM Funk",
-      "type": "GENRE",
-      "corridor": "black-atlantic",
-      "region": "South America",
-      "place": "Rio de Janeiro",
-      "start_year": 2010,
-      "date_basis": "Provisional 2010s development anchor",
-      "summary": "High-tempo contemporary funk carioca variant",
-      "aliases": [],
-      "status": "CANDIDATE"
-    },
-    {
-      "id": "GEN-000018",
-      "label": "Funk Mandelão",
-      "type": "GENRE",
-      "corridor": "black-atlantic",
-      "region": "South America",
-      "place": "São Paulo",
-      "start_year": 2015,
-      "date_basis": "Provisional 2010s scene anchor",
-      "summary": "Brazilian funk variant identified with São Paulo scenes",
-      "aliases": [],
-      "status": "CANDIDATE"
-    },
-    {
       "id": "GEN-000019",
       "label": "Gqom",
       "type": "GENRE",
@@ -371,19 +332,6 @@
       "status": "CONTEXT"
     },
     {
-      "id": "GEN-000021",
-      "label": "Afro House",
-      "type": "GENRE",
-      "corridor": "black-atlantic",
-      "region": "Africa",
-      "place": "Southern Africa",
-      "start_year": 1995,
-      "date_basis": "Highly approximate contextual anchor; geography broad",
-      "summary": "African house family with multiple local developments",
-      "aliases": [],
-      "status": "CANDIDATE"
-    },
-    {
       "id": "GEN-000022",
       "label": "Footwork",
       "type": "GENRE",
@@ -395,32 +343,6 @@
       "summary": "Chicago fast footwork dance and electronic production",
       "aliases": [],
       "status": "CONTEXT"
-    },
-    {
-      "id": "GEN-000023",
-      "label": "UK Funky",
-      "type": "GENRE",
-      "corridor": "black-atlantic",
-      "region": "Europe",
-      "place": "London",
-      "start_year": 2005,
-      "date_basis": "Approximate mid-2000s anchor",
-      "summary": "UK club practice that draws on multiple dance lineages",
-      "aliases": [],
-      "status": "CANDIDATE"
-    },
-    {
-      "id": "GEN-000024",
-      "label": "Philly Club",
-      "type": "GENRE",
-      "corridor": "black-atlantic",
-      "region": "North America",
-      "place": "Philadelphia",
-      "start_year": 2008,
-      "date_basis": "Provisional mid-2000s/2010s anchor",
-      "summary": "Philadelphia club scene and related styles",
-      "aliases": [],
-      "status": "CANDIDATE"
     },
     {
       "id": "GEN-000030",
@@ -689,32 +611,6 @@
         "Regional Dangdut"
       ],
       "status": "CONTEXT"
-    },
-    {
-      "id": "GEN-000055",
-      "label": "Dangdut Melayu",
-      "type": "GENRE",
-      "corridor": "indonesia",
-      "region": "Southeast Asia",
-      "place": "Riau",
-      "start_year": 1995,
-      "date_basis": "Provisional decade anchor",
-      "summary": "Regional Malay-influenced dangdut practice",
-      "aliases": [],
-      "status": "CANDIDATE"
-    },
-    {
-      "id": "GEN-000056",
-      "label": "Saluang Dangdut",
-      "type": "GENRE",
-      "corridor": "indonesia",
-      "region": "Southeast Asia",
-      "place": "West Sumatra",
-      "start_year": 1995,
-      "date_basis": "Provisional decade anchor",
-      "summary": "Minang-region local dangdut practice",
-      "aliases": [],
-      "status": "CANDIDATE"
     },
     {
       "id": "GEN-000057",

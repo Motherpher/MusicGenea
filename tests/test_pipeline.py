@@ -29,6 +29,13 @@ class CorpusTests(unittest.TestCase):
             self.assertTrue(all(x["status"] == "SUPPORTED" and x["sources"] for x in graph["edges"]))
             self.assertTrue(all(x["id"].startswith("GEN-") or x["id"].startswith("ENT-") for x in graph["nodes"]))
 
+    def test_canonical_excludes_candidates(self):
+        genres = load_csv(ROOT/"data/canonical/genres.csv")
+        staged = load_csv(ROOT/"data/staging/candidate_genres.csv")
+        self.assertTrue(all(g["status"] != "CANDIDATE" for g in genres))
+        self.assertTrue(all(g["status"] == "CANDIDATE" for g in staged))
+        self.assertFalse(set(g["id"] for g in genres) & set(g["id"] for g in staged))
+
     def test_reject_duplicate_genre_ids(self):
         with tempfile.TemporaryDirectory() as t:
             tmp = Path(t)

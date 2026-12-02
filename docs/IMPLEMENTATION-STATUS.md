@@ -16,3 +16,6 @@ MG-WP03: interactive static atlas, canonical graph compiler, reproducible JSON e
 
 ## Evidence limitations
 The 19 SUPPORTED pilot claim records are source-linked, but several source access levels are excerpt/abstract only. The word SUPPORTED denotes a provisional research claim state here, not final external publication clearance. Full source reading and adversarial cultural review remain necessary.
+
+## Staging correction
+Candidate genres are stored in data/staging/candidate_genres.csv rather than the canonical export. Candidate relationships can reference staged IDs; they remain absent from the published graph. Canonical and staging IDs must not collide. This separation is verified in tests/test_pipeline.py.

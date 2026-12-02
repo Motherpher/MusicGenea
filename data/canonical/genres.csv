@@ -9,20 +9,14 @@ GEN-000007,Freestyle,black-atlantic,North America,New York,1983,Approximate earl
 GEN-000008,Ghetto House,black-atlantic,North America,Chicago,1990,Approximate decade anchor,Chicago club style with strongly rhythmic minimal tracks,,CONTEXT
 GEN-000009,Techno,black-atlantic,North America,Detroit,1985,Approximate mid-1980s anchor,Electronic dance music developed in Detroit,,CONTEXT
 GEN-000010,Kuduro,black-atlantic,Africa,Luanda,1990,Approximate turn-of-1990s anchor; emergence debated,Angolan electronic dance and performance practice produced through collective studio networks,,EVIDENCED
-GEN-000011,Batida,black-atlantic,Europe,Lisbon,2008,Illustrative modern Lisbon electronic context; exact lineage unverified,Portuguese-speaking urban electronic production label,,CANDIDATE
 GEN-000012,Soca,black-atlantic,Caribbean,Trinidad and Tobago,1974,Approximate 1970s contextual anchor,Caribbean dance genre with calypso inheritance,,CONTEXT
 GEN-000013,Zouk,black-atlantic,Caribbean,Martinique/Guadeloupe,1980,Approximate 1980s contextual anchor,French Caribbean dance-music practice,,CONTEXT
 GEN-000014,Semba,black-atlantic,Africa,Angola,1950,Contextual temporal anchor not verified for exact emergence,Angolan musical and dance tradition,,CONTEXT
-GEN-000015,Hip-Hop,black-atlantic,North America,Bronx,1973,Approximate 1970s movement emergence anchor,"Interrelated music, dance and DJ culture",,CONTEXT
+GEN-000015,Hip-Hop,black-atlantic,North America,Bronx,1973,Approximate 1970s movement emergence anchor,"""Interrelated music"," dance and DJ culture""",,CONTEXT
 GEN-000016,Funk,black-atlantic,North America,United States,1967,Approximate 1960s consolidation anchor,African-American rhythmic music practice,,CONTEXT
-GEN-000017,150 BPM Funk,black-atlantic,South America,Rio de Janeiro,2010,Provisional 2010s development anchor,High-tempo contemporary funk carioca variant,,CANDIDATE
-GEN-000018,Funk Mandelão,black-atlantic,South America,São Paulo,2015,Provisional 2010s scene anchor,Brazilian funk variant identified with São Paulo scenes,,CANDIDATE
 GEN-000019,Gqom,black-atlantic,Africa,Durban,2010,Approximate 2010s contextual anchor,South African electronic club style,,CONTEXT
 GEN-000020,Amapiano,black-atlantic,Africa,South Africa,2014,Approximate 2010s contextual anchor,South African piano-led electronic dance practice,,CONTEXT
-GEN-000021,Afro House,black-atlantic,Africa,Southern Africa,1995,Highly approximate contextual anchor; geography broad,African house family with multiple local developments,,CANDIDATE
 GEN-000022,Footwork,black-atlantic,North America,Chicago,2000,Approximate 2000s anchor,Chicago fast footwork dance and electronic production,,CONTEXT
-GEN-000023,UK Funky,black-atlantic,Europe,London,2005,Approximate mid-2000s anchor,UK club practice that draws on multiple dance lineages,,CANDIDATE
-GEN-000024,Philly Club,black-atlantic,North America,Philadelphia,2008,Provisional mid-2000s/2010s anchor,Philadelphia club scene and related styles,,CANDIDATE
 GEN-000030,Ragtime,jazz,North America,United States,1895,Late-19th century contextual anchor,Syncopated piano-centred composition and performance,,CONTEXT
 GEN-000031,Blues,jazz,North America,United States,1900,Approximate turn-of-20th century anchor,African American song and performance traditions,,CONTEXT
 GEN-000032,Early Jazz,jazz,North America,New Orleans,1910,Approximate early-20th century anchor,Early collective improvisatory jazz ensembles,New Orleans Jazz,EVIDENCED
@@ -43,8 +37,6 @@ GEN-000051,Indian Film Music,indonesia,South Asia,India,1940,Illustrative contex
 GEN-000052,Dangdut,indonesia,Southeast Asia,Indonesia,1970,Approximate 1970s commercial consolidation,Indonesian popular genre shaped by Malay and other popular music influences,,EVIDENCED
 GEN-000053,Dangdut Koplo,indonesia,Southeast Asia,East Java,1995,Mid-1990s emergence documented by Weintraub 2013,East Javanese regional dangdut with distinctive rhythms and performance aesthetics,Koplo,EVIDENCED
 GEN-000054,Dangdut Daerah,indonesia,Southeast Asia,Indonesia,1990,Category-level approximate contextual anchor,Umbrella category for regional dangdut forms,Regional Dangdut,CONTEXT
-GEN-000055,Dangdut Melayu,indonesia,Southeast Asia,Riau,1995,Provisional decade anchor,Regional Malay-influenced dangdut practice,,CANDIDATE
-GEN-000056,Saluang Dangdut,indonesia,Southeast Asia,West Sumatra,1995,Provisional decade anchor,Minang-region local dangdut practice,,CANDIDATE
 GEN-000057,Indonesian Pop,indonesia,Southeast Asia,Indonesia,1960,Approximate contextual decade anchor,Broad Indonesian popular music category,,CONTEXT
 GEN-000058,Middle Eastern Popular Music,indonesia,West Asia,Multiple regions,1950,Approximate mid-20th-century contextual anchor,Regional popular-music practices influencing Indonesian forms,,CONTEXT
 GEN-000059,Indonesian Rock,indonesia,Southeast Asia,Indonesia,1970,Illustrative 1970s anchor,Indonesian rock developments,,CONTEXT
